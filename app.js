@@ -23,3 +23,16 @@
     });
   }
 })();
+
+(function () {
+  var el = document.getElementById("dl-count");
+  if (!el) return;
+  fetch("https://api.github.com/repos/simonwebs/blomiva-library/releases/latest")
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (data) {
+      if (!data || !data.assets) return;
+      var total = data.assets.reduce(function (n, a) { return n + a.download_count; }, 0);
+      el.textContent = total.toLocaleString() + " downloads";
+    })
+    .catch(function () {});
+})();
