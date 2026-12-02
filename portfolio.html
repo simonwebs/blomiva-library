@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simon Agbey | Full Stack Developer Portfolio</title>
+  <meta name="description" content="Simon S. Agbey, full stack developer from Accra, Ghana. Founder and lead developer of Blomiva.com, with projects in school management, offline web apps and cited writing.">
+  <meta name="author" content="Simon S. Agbey">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://simonwebs.github.io/blomiva-library/portfolio.html">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Simon Agbey | Full Stack Developer Portfolio">
+  <meta property="og:description" content="Full stack developer. Founder of Blomiva.com.">
+  <meta property="og:url" content="https://simonwebs.github.io/blomiva-library/portfolio.html">
+  <meta name="twitter:card" content="summary">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      document.documentElement.lang = "en";
+      try {
+        var t = localStorage.getItem("theme");
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Simon S. Agbey",
+    "jobTitle": "Full Stack Developer",
+    "homeLocation": { "@type": "Place", "name": "Accra, Ghana" },
+    "url": "https://simonwebs.github.io/blomiva-library/portfolio.html",
+    "sameAs": ["https://www.linkedin.com/in/simonagbey/"],
+    "worksFor": { "@type": "Organization", "name": "Blomiva.com", "url": "https://blomiva.com" }
+  }
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="index.html" aria-label="Blomiva Library home">
+      <span class="logo"><svg class="ico" width="20" height="20" aria-hidden="true"><use href="icons.svg#i-book"/></svg></span>
+      <span>Blomiva Library</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html">Library</a>
+      <a href="portfolio.html" aria-current="page">Portfolio</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
+      <svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-moon"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="container pf-hero" aria-labelledby="pf-title">
+    <div class="pf-inner">
+      <div>
+        <span class="eyebrow">Full Stack Developer · Accra, Ghana</span>
+        <h1 id="pf-title">Simon Agbey | Portfolio</h1>
+        <p class="lead">
+          Founder and lead developer of Blomiva.com. I design, build and ship full stack products,
+          from the database and server to offline-first interfaces that work on slow connections.
+        </p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:simonwebdev77@gmail.com">
+            <svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-mail"/></svg> Email Simon
+          </a>
+          <a class="btn" href="https://www.linkedin.com/in/simonagbey/" target="_blank" rel="noopener noreferrer">
+            <svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-users"/></svg> LinkedIn profile
+          </a>
+        </div>
+      </div>
+      <img class="pf-photo" src="simonagbey.jpg" alt="Simon Agbey, full stack developer" width="600" height="750" fetchpriority="high" decoding="async">
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="projects-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="projects-title">Selected projects</h2>
+        <p>Production work across school management, offline tools and cited writing.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-layers"/></svg></div>
+          <h3>Blomiva.com</h3>
+          <p>A web-based management platform for schools, nonprofits and small businesses, covering records, attendance, fees and more.</p>
+          <ul class="tags"><li>React 19</li><li>Meteor 3.6</li><li>MongoDB</li></ul>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-book"/></svg></div>
+          <h3>Blomiva Library</h3>
+          <p>Offline book search. Find exact phrases, ask questions and get the matching sentence and page, then write with APA, MLA or Chicago citations.</p>
+          <ul class="tags"><li>PWA</li><li>IndexedDB</li><li>Service Worker</li></ul>
+          <div class="card-links"><a href="index.html">Open the library</a></div>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-shield"/></svg></div>
+          <h3>Offline missionary reporting</h3>
+          <p>A reporting module upgraded to work on low internet and fully offline, syncing once a connection returns.</p>
+          <ul class="tags"><li>Offline-first</li><li>Sync</li><li>Meteor</li></ul>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-users"/></svg></div>
+          <h3>Parent portal</h3>
+          <p>Guardians sign in to see linked children's attendance and fees. Owners control who gets access.</p>
+          <ul class="tags"><li>Role-based access</li><li>Dashboards</li></ul>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-briefcase"/></svg></div>
+          <h3>Storefront and marketplace</h3>
+          <p>Checkout, seller dashboard, listings, inquiries and purchase requests, reviewed for production readiness.</p>
+          <ul class="tags"><li>Checkout</li><li>Dashboards</li><li>Performance</li></ul>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-pen"/></svg></div>
+          <h3>Membership join forms</h3>
+          <p>A public application page, applicant emails, invites and an owner dashboard with views, countries and social-channel insights.</p>
+          <ul class="tags"><li>Forms</li><li>Email</li><li>Analytics</li></ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="skills-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="skills-title">Skills</h2>
+        <p>The tools I use from database to interface.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <h3>Frontend</h3>
+          <ul class="skills-list">
+            <li>React 19, responsive layouts, light and dark themes</li>
+            <li>Accessibility, Core Web Vitals and SEO</li>
+            <li>Progressive web apps with offline support</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Backend and data</h3>
+          <ul class="skills-list">
+            <li>Meteor 3 with MongoDB publications and methods</li>
+            <li>Role-based access for owners, admins and guardians</li>
+            <li>Search indexes and offline sync design</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Tooling and languages</h3>
+          <ul class="skills-list">
+            <li>JavaScript, Python for data processing</li>
+            <li>Git and GitHub, deployment to static and Meteor hosting</li>
+            <li>Vanilla JS apps with no framework when speed matters</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" aria-labelledby="exp-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="exp-title">Experience</h2>
+        <p>Building software since 2019, working across English- and French-speaking West Africa.</p>
+      </div>
+      <div class="timeline">
+        <div class="item">
+          <h3>Founder and lead developer, Blomiva.com</h3>
+          <p>Designing and building a web-based management platform for schools, nonprofits and small businesses.</p>
+        </div>
+        <div class="item">
+          <h3>Full stack developer</h3>
+          <p>Shipping production features across the platform, from database design and server methods to responsive interfaces and offline-capable tools.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="contact-title">Contact</h2>
+        <p>Open to full stack projects and collaborations. Send an email and I'll reply.</p>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="mailto:simonwebdev77@gmail.com">
+          <svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-mail"/></svg> simonwebdev77@gmail.com
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot-grid">
+    <div>
+      <h3>Simon Agbey</h3>
+      <p>Full stack developer and founder of Blomiva.com, building tools for schools, nonprofits and students.</p>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <ul class="foot-links">
+        <li><a href="index.html">Blomiva Library</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="offline/get.html">Install on device</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul class="foot-links">
+        <li><a href="mailto:simonwebdev77@gmail.com">simonwebdev77@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/simonagbey/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container foot-bottom">© <span id="year">2026</span> Simon Agbey. Blomiva Library.</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
