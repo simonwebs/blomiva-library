@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Blomiva Library: Search Your Books Offline | Blomiva.com</title>
+  <meta name="description" content="Search your books offline, get exact sentences and page numbers, and write teachings, sermons and articles with sources. A free tool from Blomiva.com, built by Simon S. Agbey.">
+  <meta name="author" content="Simon S. Agbey">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://simonwebs.github.io/blomiva-library/">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#f6f7fb" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1115" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Blomiva.com">
+  <meta property="og:title" content="Blomiva Library: Search Your Books Offline">
+  <meta property="og:description" content="Exact answers with page numbers, offline search, and cited writing for students and teachers.">
+  <meta property="og:url" content="https://simonwebs.github.io/blomiva-library/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="styles.css">
+  <script>
+    (function () {
+      document.documentElement.lang = "en";
+      try {
+        var t = localStorage.getItem("theme");
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Blomiva Library",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Any modern browser",
+    "url": "https://simonwebs.github.io/blomiva-library/",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+    "author": { "@type": "Person", "name": "Simon S. Agbey" },
+    "publisher": { "@type": "Organization", "name": "Blomiva.com", "url": "https://blomiva.com" }
+  }
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container bar">
+    <a class="brand" href="index.html" aria-label="Blomiva Library home">
+      <span class="logo"><svg class="ico" width="20" height="20" aria-hidden="true"><use href="icons.svg#i-book"/></svg></span>
+      <span>Blomiva Library</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Library</a>
+      <a href="portfolio.html">Portfolio</a>
+    </nav>
+    <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Dark mode">
+      <svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-moon"/></svg>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div>
+      <span class="eyebrow">Free · Works offline</span>
+      <h1 id="hero-title">Search your books offline and get the exact page</h1>
+      <p class="lead">
+        Blomiva Library lets students, teachers and preachers search their books,
+        ask questions, and write with cited sources, even without internet.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="downloads/blomiva-library.tar.gz" download>
+          <svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-download"/></svg> Download
+        </a>
+        <a class="btn" href="offline/get.html">
+          <svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-devices"/></svg> Install on device
+        </a>
+      </div>
+      <p class="meta">Version 1.0.0 · blomiva-library.tar.gz · Updated 2026-12-02</p>
+    </div>
+
+    <svg class="hero-art" viewBox="0 0 400 300" role="img" aria-label="Animated illustration of books and a search pulse">
+      <circle class="ring" cx="200" cy="150" r="115"/>
+      <g class="float">
+        <rect class="page" x="90" y="110" width="70" height="100" rx="8"/>
+        <line x1="105" y1="130" x2="145" y2="130" stroke="currentColor" stroke-width="3"/>
+        <line x1="105" y1="145" x2="140" y2="145" stroke="currentColor" stroke-width="3"/>
+      </g>
+      <g class="float f2">
+        <rect class="page" x="165" y="90" width="70" height="120" rx="8"/>
+        <line x1="180" y1="115" x2="220" y2="115" stroke="currentColor" stroke-width="3"/>
+        <line x1="180" y1="130" x2="215" y2="130" stroke="currentColor" stroke-width="3"/>
+      </g>
+      <g class="float f3">
+        <rect class="page" x="240" y="120" width="70" height="90" rx="8"/>
+      </g>
+      <path class="draw" d="M120 235 C 180 265, 260 265, 300 230"/>
+    </svg>
+  </section>
+
+  <section class="section alt" aria-labelledby="features-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="features-title">Everything you need in one offline tool</h2>
+        <p>Built to be fast, private and easy to use on any screen.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-search"/></svg></div>
+          <h3>Offline search</h3>
+          <p>Find exact phrases, sentences or any words across your books, with no internet needed.</p>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-book"/></svg></div>
+          <h3>Exact answers with page</h3>
+          <p>Ask a question and see the matching sentence, paragraph and page number.</p>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-pen"/></svg></div>
+          <h3>Write with sources</h3>
+          <p>Draft teachings, sermons, summaries and articles with APA, MLA or Chicago citations.</p>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-speaker"/></svg></div>
+          <h3>Voice and read aloud</h3>
+          <p>Ask by voice and hear answers read back.</p>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-shield"/></svg></div>
+          <h3>Private by design</h3>
+          <p>Your books are stored on your own device.</p>
+        </article>
+        <article class="card">
+          <div class="badge"><svg class="ico" width="22" height="22" aria-hidden="true"><use href="icons.svg#i-devices"/></svg></div>
+          <h3>Any device</h3>
+          <p>Works on phones, tablets and computers, in light or dark mode, and installs like an app.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="about-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="about-title">About Blomiva.com</h2>
+        <p>Blomiva.com is a web-based management platform for schools, nonprofits and small businesses. It helps organizations run their daily work from one place:</p>
+      </div>
+      <ul class="chips">
+        <li><svg class="ico" width="18" height="18" aria-hidden="true"><use href="icons.svg#i-check"/></svg><span>School records, attendance and fees</span></li>
+        <li><svg class="ico" width="18" height="18" aria-hidden="true"><use href="icons.svg#i-check"/></svg><span>Parent portal for guardians</span></li>
+        <li><svg class="ico" width="18" height="18" aria-hidden="true"><use href="icons.svg#i-check"/></svg><span>Membership and public join forms</span></li>
+        <li><svg class="ico" width="18" height="18" aria-hidden="true"><use href="icons.svg#i-check"/></svg><span>Storefront and marketplace</span></li>
+        <li><svg class="ico" width="18" height="18" aria-hidden="true"><use href="icons.svg#i-check"/></svg><span>Offline reporting for low-connectivity areas</span></li>
+      </ul>
+      <a class="text-link" href="https://blomiva.com" target="_blank" rel="noopener noreferrer">
+        <svg class="ico" width="18" height="18" aria-hidden="true"><use href="icons.svg#i-globe"/></svg> Visit Blomiva.com
+      </a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot-grid">
+    <div>
+      <h3>Simon Agbey</h3>
+      <p>Full stack developer and founder of Blomiva.com, building tools for schools, nonprofits and students.</p>
+    </div>
+    <div>
+      <h3>Pages</h3>
+      <ul class="foot-links">
+        <li><a href="index.html">Blomiva Library</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="offline/get.html">Install on device</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul class="foot-links">
+        <li><a href="mailto:simonwebdev77@gmail.com">simonwebdev77@gmail.com</a></li>
+        <li><a href="https://blomiva.com" target="_blank" rel="noopener noreferrer">Blomiva.com</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container foot-bottom">© <span id="year">2026</span> Simon Agbey. Blomiva Library.</div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
