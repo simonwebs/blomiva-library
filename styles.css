@@ -112,3 +112,9 @@ ul { margin: 0; }
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .hero-art .draw { stroke-dashoffset: 0; }
 }
+
+/* Stats chips under the buttons */
+.stats { list-style: none; padding: 0; margin: 20px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+.stat { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border); color: var(--text); font-size: .9rem; font-weight: 600; }
+.stat .ico { color: var(--ink); }
+.stat-count { font-variant-numeric: tabular-nums; }
