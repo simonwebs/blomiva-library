@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fde047">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <meta name="description" content="Install Blomiva Library on your phone, tablet, or computer, and search your books offline.">
+  <title>Get Blomiva Library</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top">
+    <div class="top-row">
+      <a class="brand" href="index.html" aria-label="Blomiva Library, go to home">
+        <span class="logo" aria-hidden="true">B</span>
+        <div class="brand-text">
+          <h1>Blomiva Library</h1>
+          <small>Search your books, even offline</small>
+        </div>
+      </a>
+      <a class="icon-action" href="index.html" aria-label="Go to the library" title="Go to the library"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg></a>
+    </div>
+  </header>
+
+  <main class="get">
+    <section class="card hero">
+      <h2 id="get-title">Install Blomiva Library</h2>
+      <p id="get-lede" class="muted">Install it on your device. It opens like an app and works offline.</p>
+
+      <button id="get-install" class="btn" type="button" hidden>Install on this device</button>
+      <a id="get-open" class="btn-secondary" href="index.html" hidden>Open Blomiva Library</a>
+      <ol id="get-steps" class="steps" hidden></ol>
+      <p id="get-note" class="notice" aria-live="polite" hidden></p>
+    </section>
+
+    <section class="card">
+      <h2>Share with someone</h2>
+      <p class="muted">Send this page so others can install the app.</p>
+      <div class="share-row">
+        <a id="share-wa" class="btn-share btn-whatsapp" href="#" target="_blank" rel="noopener">WhatsApp</a>
+        <a id="share-fb" class="btn-share btn-facebook" href="#" target="_blank" rel="noopener">Facebook</a>
+        <button id="share-copy" class="btn-share" type="button">Copy link</button>
+        <button id="share-more" class="btn-share" type="button" hidden>More options</button>
+      </div>
+      <p id="share-status" class="notice" aria-live="polite"></p>
+    </section>
+
+    <p class="muted fine-print">Android, iPhone, iPad, Windows, and Mac.</p>
+  </main>
+
+  <script src="get.js" defer></script>
+</body>
+</html>
